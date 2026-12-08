@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI",
+  "description": "End-to-end multi-agent internship and job application automation platform powered by Google Gemini, Gmail, and Google Calendar.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

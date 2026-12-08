@@ -1,0 +1,122 @@
+{
+  "users": [
+    {
+      "id": "usr_3b1358cf-55c",
+      "uid": "test_uid_1795771706543",
+      "email": "test@example.com",
+      "displayName": "Test Candidate",
+      "photoUrl": null,
+      "authProvider": "local",
+      "createdAt": "2026-11-27T09:28:26.543Z",
+      "updatedAt": "2026-11-27T09:28:26.543Z"
+    },
+    {
+      "id": "usr_3fc51382-24a",
+      "uid": "test_uid_1795771731416",
+      "email": "test@example.com",
+      "displayName": "Test Candidate",
+      "photoUrl": null,
+      "authProvider": "local",
+      "createdAt": "2026-11-27T09:28:51.416Z",
+      "updatedAt": "2026-11-27T09:28:51.416Z"
+    }
+  ],
+  "candidateProfiles": [],
+  "resumes": [],
+  "extractedSkills": [],
+  "companies": [],
+  "jobListings": [],
+  "jobRequirements": [],
+  "applications": [
+    {
+      "id": "app_11b43152-f4f",
+      "userId": "usr_3b1358cf-55c",
+      "jobId": "job_1",
+      "companyId": "cmp_1",
+      "resumeId": "res_1",
+      "companyName": "Acme Labs",
+      "jobTitle": "Backend Intern",
+      "recipientEmail": "jobs@acme.test",
+      "applyUrl": "https://acme.test/careers",
+      "tailoredSummary": "Summary",
+      "coverLetter": "Cover letter",
+      "emailSubject": "Application for Backend Intern",
+      "emailBody": "Body",
+      "attachedResumeName": "resume.pdf",
+      "status": "draft_pending_approval",
+      "gmailMessageId": null,
+      "deliveryMethod": "gmail",
+      "submittedAt": null,
+      "createdAt": "2026-11-27T09:28:26.544Z",
+      "updatedAt": "2026-11-27T09:28:26.544Z"
+    },
+    {
+      "id": "app_9898a11b-978",
+      "userId": "usr_3fc51382-24a",
+      "jobId": "job_1",
+      "companyId": "cmp_1",
+      "resumeId": "res_1",
+      "companyName": "Acme Labs",
+      "jobTitle": "Backend Intern",
+      "recipientEmail": "jobs@acme.test",
+      "applyUrl": "https://acme.test/careers",
+      "tailoredSummary": "Summary",
+      "coverLetter": "Cover letter",
+      "emailSubject": "Application for Backend Intern",
+      "emailBody": "Body",
+      "attachedResumeName": "resume.pdf",
+      "status": "draft_pending_approval",
+      "gmailMessageId": null,
+      "deliveryMethod": "gmail",
+      "submittedAt": null,
+      "createdAt": "2026-11-27T09:28:51.417Z",
+      "updatedAt": "2026-11-27T09:28:51.417Z"
+    }
+  ],
+  "emailMessages": [],
+  "interviewInvitations": [],
+  "interviewSchedules": [],
+  "notifications": [],
+  "agentExecutionLogs": [],
+  "userPreferences": [
+    {
+      "id": "pref_93242933-54b",
+      "userId": "usr_3b1358cf-55c",
+      "timezone": "Asia/Kolkata",
+      "preferredDays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "windowStartHour": "10:00",
+      "windowEndHour": "17:00",
+      "minNoticeHours": 24,
+      "autoSchedulePreApproved": false,
+      "voiceResponsesEnabled": true,
+      "preferredLanguage": "auto",
+      "updatedAt": "2026-11-27T09:28:26.544Z"
+    },
+    {
+      "id": "pref_2b413b27-c9d",
+      "userId": "usr_3fc51382-24a",
+      "timezone": "Asia/Kolkata",
+      "preferredDays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "windowStartHour": "10:00",
+      "windowEndHour": "17:00",
+      "minNoticeHours": 24,
+      "autoSchedulePreApproved": false,
+      "voiceResponsesEnabled": true,
+      "preferredLanguage": "auto",
+      "updatedAt": "2026-11-27T09:28:51.416Z"
+    }
+  ],
+  "calendarEvents": []
+}
